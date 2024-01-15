@@ -8,3 +8,7 @@ Testing
 
 
 
+| Syntax | Description |
+| --- | ----------- |
+| Header | Title |
+| Paragraph | Text |
